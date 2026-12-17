@@ -23,9 +23,10 @@ Budget is zero: every asset is self-made or CC0, one line per asset.
 | `audio/sfx/sfx_impact_wall.ogg` | "Crash Collision" by qubodup, OpenGameArt (opengameart.org/content/crash-collision) | CC0 | Dec 12, 2026 |
 | `audio/sfx/sfx_amb_jungle_loop.ogg` | "Swamp Environment Audio" by lokif, OpenGameArt (opengameart.org/content/swamp-environment-audio): 40 s cut from 0:30, crossfaded into a loop | CC0 | Dec 12, 2026 |
 | `audio/sfx/sfx_amb_bird_a.ogg`, `_bird_b`, `_frog`, `_cricket` | "Bird, cricket, frog and mosquito sounds" by AJ, OpenGameArt (opengameart.org/content/birdcricketfrog-and-mosquito-sounds) | CC0 | Dec 12, 2026 |
-| `audio/music/music_race_loop.ogg`, `music_menu_loop.ogg` (race and menu music loops) | Composed and synthesised from sine, saw and noise waves by `tools/make_music.py` (no samples) | Own work | Dec 14, 2026 |
+| `audio/music/music_race_loop.ogg`, `music_menu_loop.ogg` (race loop and the Home theme; the Home theme rewritten with its own melody Dec 17) | Composed and synthesised from sine, saw, pulse and noise waves by `tools/make_music.py` (no samples) | Own work | Dec 14, 2026 (Home theme Dec 17) |
 | `audio/music/music_race_icy_loop.ogg`, `music_race_dirt_loop.ogg` (Icy road and Dirt road race loops) | Composed and synthesised by `tools/make_music.py` (no samples) | Own work | Dec 15, 2026 |
-| `audio/sfx/sfx_finish_win.ogg`, `sfx_finish_place.ogg` (finish jingles) | Synthesised by `tools/make_music.py` (no samples) | Own work | Dec 14, 2026 |
+| `audio/sfx/sfx_finish_win.ogg`, `sfx_finish_place.ogg` (finish jingles, longer from Dec 17) | Composed and synthesised by `tools/make_music.py` (no samples) | Own work | Dec 14, 2026 (Dec 17) |
+| `audio/sfx/sfx_race_start.ogg` (countdown music) | Composed and synthesised by `tools/make_music.py` (no samples) | Own work | Dec 17, 2026 |
 | App icon `icon.svg` | Drawn by hand in SVG | Own work | Dec 12, 2026 |
 | App icons `art/app/app_icon_144/180/512.png` | Rendered from `icon.svg` | Own work | Dec 13, 2026 |
 | UI font | Godot's built-in default font (Open Sans) | OFL 1.1, ships with Godot | Dec 12, 2026 |
