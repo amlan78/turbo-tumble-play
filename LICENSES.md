@@ -4,11 +4,12 @@ Budget is zero: every asset is self-made or CC0, one line per asset.
 
 | Asset | Source | Licence | Added |
 |---|---|---|---|
-| `art/trucks/truck_torvan/truck_torvan_base.fbx` (Torvan body and wheels) | "Free Low Poly Vehicles Pack" by Raphael Gonçalves (Rgsdev), OpenGameArt (opengameart.org/content/free-low-poly-vehicles-pack): `Pickup/Pickup.fbx`. Repainted and baked to one vertex-colour surface in `scripts/truck_visual.gd` | CC0 (pack License.txt) | Dec 12, 2026 |
-| `art/trucks/truck_brakka/truck_brakka_base.fbx` (Brakka body and wheels) | Same pack: `SUV/SUV.fbx`, treated the same way | CC0 (pack License.txt) | Dec 12, 2026 |
+| All 14 cars at final art (bodies, cab glass, lamps, wheels, far versions; 12 body styles), `scripts/hero_truck.gd` and `scripts/art_kit.gd`; replaces the Torvan and Brakka CC0 model files ("Free Low Poly Vehicles Pack" by Rgsdev, CC0: `Pickup.fbx`, `SUV.fbx`), which are removed from the build | Modelled in code from our own lineup sheet (step 69): no downloaded model, no real maker's design | Own work | Dec 17, 2026 |
 | `art/props/prop_palm/prop_palm_tall_base.glb` | "Nature Kit" (2.1) by Kenney, OpenGameArt (opengameart.org/content/nature-kit): `tree_palmTall.glb`. Baked to one vertex-colour surface and tinted in `scripts/track_builder.gd` | CC0 | Dec 12, 2026 |
 | `art/props/prop_rock/prop_rock_d_base.glb` | "Nature Kit" (2.1) by Kenney, OpenGameArt (opengameart.org/content/nature-kit): `rock_largeD.glb`. Baked to one vertex-colour surface and tinted in `scripts/track_builder.gd` | CC0 | Dec 12, 2026 |
 | `art/props/prop_stump/prop_stump_old_base.glb` | "Nature Kit" (2.1) by Kenney, OpenGameArt (opengameart.org/content/nature-kit): `stump_old.glb`. Baked to one vertex-colour surface and tinted in `scripts/track_builder.gd` | CC0 | Dec 12, 2026 |
+| Animal drivers at final art (all six: racing suit, open-face helmet, faces, arms on the wheel), `scripts/hero_truck.gd` | Built from primitives in code (step 69) | Own work | Dec 17, 2026 |
+| Final art on all 8 tracks: clay, gravel, packed-snow and ice road textures, jungle, snow and dry-grass ground, mossy and sandstone rock, tree-canopy texture (`scripts/track_art.gd`, baked to `art/textures/tex_track_final/`), bend kerbs and tree crowns (`scripts/track_builder.gd`) | Painted in code at load (step 69): no downloaded images | Own work | Dec 17, 2026 |
 | Fallback truck shapes (used if a model file is missing) | Built from primitives in `scripts/truck_visual.gd` | Own work | Dec 12, 2026 |
 | First Loop track, walls, ramp, logs, start arch | Generated in `scripts/track_builder.gd` | Own work | Dec 12, 2026 |
 | Leaf, fern, ground detail, smoke and shadow textures | Generated in code at startup | Own work | Dec 12, 2026 |
@@ -32,4 +33,4 @@ Budget is zero: every asset is self-made or CC0, one line per asset.
 | UI font | Godot's built-in default font (Open Sans) | OFL 1.1, ships with Godot | Dec 12, 2026 |
 | Godot Engine 4.8 runtime | godotengine.org | MIT | Dec 12, 2026 |
 
-Third-party files in the build are the CC0 truck models, nature-kit props and sounds listed above (no attribution required; credited here anyway). No third-party textures or music are in the build; the music is our own.
+Third-party files in the build are the CC0 nature-kit props and sounds listed above (no third-party car models since step 69) (no attribution required; credited here anyway). No third-party textures or music are in the build; the music is our own.
