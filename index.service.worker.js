@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797569308|e120f8b';
+const CACHE_VERSION = '1797571001|867a020';
 /** @type {string} */
 const CACHE_PREFIX = 'Turbo Tumble-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
