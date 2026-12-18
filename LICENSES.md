@@ -5,6 +5,7 @@ Budget is zero: every asset is self-made or CC0, one line per asset.
 | Asset | Source | Licence | Added |
 |---|---|---|---|
 | All 14 cars at final art (bodies, cab glass, lamps, wheels, far versions; 12 body styles), `scripts/hero_truck.gd` and `scripts/art_kit.gd`; replaces the Torvan and Brakka CC0 model files ("Free Low Poly Vehicles Pack" by Rgsdev, CC0: `Pickup.fbx`, `SUV.fbx`), which are removed from the build | Modelled in code from our own lineup sheet (step 69): no downloaded model, no real maker's design | Own work | Dec 17, 2026 |
+| Six slick cars (Nyx, Zenko, Solstra, Vexa, Ember, Jadeo: bodies, decals, neon trim, glowing rims, far versions), `scripts/slick_car.gd` | Modelled in code (step 79) on the final-art kit; no downloaded model, no real maker's design or logo | Own work | Dec 18, 2026 |
 | `art/props/prop_palm/prop_palm_tall_base.glb` | "Nature Kit" (2.1) by Kenney, OpenGameArt (opengameart.org/content/nature-kit): `tree_palmTall.glb`. Baked to one vertex-colour surface and tinted in `scripts/track_builder.gd` | CC0 | Dec 12, 2026 |
 | `art/props/prop_rock/prop_rock_d_base.glb` | "Nature Kit" (2.1) by Kenney, OpenGameArt (opengameart.org/content/nature-kit): `rock_largeD.glb`. Baked to one vertex-colour surface and tinted in `scripts/track_builder.gd` | CC0 | Dec 12, 2026 |
 | `art/props/prop_stump/prop_stump_old_base.glb` | "Nature Kit" (2.1) by Kenney, OpenGameArt (opengameart.org/content/nature-kit): `stump_old.glb`. Baked to one vertex-colour surface and tinted in `scripts/track_builder.gd` | CC0 | Dec 12, 2026 |
