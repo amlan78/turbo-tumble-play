@@ -39,7 +39,9 @@ Budget is zero: every asset is self-made or CC0, one line per asset.
 | `audio/sfx/sfx_race_start.ogg` (countdown music) | Composed and synthesised by `tools/make_music.py` (no samples) | Own work | Dec 17, 2026 |
 | App icon `icon.svg` | Drawn by hand in SVG | Own work | Dec 12, 2026 |
 | App icons `art/app/app_icon_144/180/512.png` | Rendered from `icon.svg` | Own work | Dec 13, 2026 |
-| UI font | Godot's built-in default font (Open Sans) | OFL 1.1, ships with Godot | Dec 12, 2026 |
+| UI fonts `art/fonts/font_lilita_one/font_lilita_one_regular.ttf` (headings, buttons, race text) | "Lilita One" by Juan Montoreano, Google Fonts repository (github.com/google/fonts/tree/main/ofl/lilitaone): LilitaOne-Regular.ttf; licence text in the same folder (`OFL.txt`) | SIL OFL 1.1 | Dec 18, 2026 |
+| `art/fonts/font_fredoka/font_fredoka_variable.ttf` (all other UI text, weights 600 and 700) | "Fredoka" by The Fredoka Project Authors, Google Fonts repository (github.com/google/fonts/tree/main/ofl/fredoka): Fredoka[wdth,wght].ttf; licence text in the same folder (`OFL.txt`) | SIL OFL 1.1 | Dec 18, 2026 |
+| Fallback UI font | Godot's built-in default font (Open Sans), used only if the fonts above fail to load | OFL 1.1, ships with Godot | Dec 12, 2026 |
 | Godot Engine 4.8 runtime | godotengine.org | MIT | Dec 12, 2026 |
 
 Third-party files in the build are the CC0 nature-kit props and sounds listed above (no third-party car models since step 69) (no attribution required; credited here anyway). No third-party textures or music are in the build; the music is our own.
